@@ -1,0 +1,1 @@
+pip install unsloth torch xformers datasets trl
